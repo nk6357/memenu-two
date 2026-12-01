@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "restaurant": {
-    "name": "Бистро «Сезон»",
-    "shortDescription": "Демонстрационное QR-меню",
-    "description": "Сезонные закуски, горячее и напитки. Пример того, как меню заведения выглядит в MeMenu.",
+    "name": "Кинкали",
+    "shortDescription": "Ресторан грузинской кухни",
+    "description": "Подлинная грузинская кухня, домашнее тепло и гостеприимство в каждом блюде.",
     "currency": "RUB",
     "locale": "ru-RU",
-    "timeZone": "Europe/Moscow",
-    "socialLinks": []
+    "timeZone": "Asia/Yekaterinburg"
   },
   "theme": {
-    "preset": "editorial"
+    "preset": "editorial",
+    "menuLayout": "auto"
   },
   "features": {
     "designGallery": true,
@@ -18,7 +18,7 @@
     "categoryNavigation": true,
     "dishModal": true,
     "contacts": false,
-    "downloadableMenu": false,
+    "downloadableMenu": true,
     "showDescriptions": true,
     "showWeights": true,
     "showLabels": true,
@@ -36,87 +36,871 @@
   },
   "seo": {
     "index": false,
-    "title": "MeMenu — галерея дизайнов QR-меню",
-    "description": null
+    "title": "Кинкали — конструктор дизайна меню",
+    "description": "Дизайн меню ресторана «Кинкали»."
   },
-  "downloads": [],
+  "downloads": [
+    {
+      "id": "menu",
+      "title": "Меню ресторана «Кинкали»",
+      "file": "restaurant/assets/documents/menu.pdf"
+    },
+    {
+      "id": "buffet",
+      "title": "Фуршетное меню",
+      "file": "restaurant/assets/documents/buffet.docx"
+    }
+  ],
   "categories": [
     {
-      "id": "starters",
-      "name": "Закуски",
-      "menuLayout": "grid",
+      "id": "salads",
+      "name": "Салаты",
       "items": [
         {
-          "id": 101,
-          "name": "Печёная морковь с орехами",
-          "description": "Йогуртовый крем, жареный фундук и свежая зелень.",
+          "id": 15,
+          "name": "ГРУЗИНСКИЙ КЛАССИЧЕСКИЙ",
+          "description": "ГРУЗИНСКИЙ САЛАТ ИЗ СВЕЖИХ ОВОЩЕЙ С ГРЕЦКИМ ОРЕХОМ, БАЗИЛИКОМ, ОСТРЫМ ПЕРЦЕМ И АРОМАТНОЙ КИНЗОЙ / 300ГР",
+          "price": 550,
+          "spiceLevel": 2,
+          "hasImage": true
+        },
+        {
+          "id": 16,
+          "name": "ГРЕЧЕСКИЙ",
+          "description": "ОВОЩИ С ДОМАШНИМ СОЛЕНЫМ СЫРОМ, ОЛИВКАМИ И МАСЛИНАМИ С КОСТОЧКОЙ / 250ГР",
+          "price": 570,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 17,
+          "name": "ИВЕРИЯ",
+          "description": "НЕЖНАЯ ГОВЯДИНА, МОРКОВЬ ПО-КОРЕЙСКИ С МАРИНОВАННЫМИ ОГУРЦАМИ И ЯЙЦОМ, МАЙОНЕЗНАЯ ЗАПРАВКА И КРАСНЫЙ ЛУК / 200ГР",
+          "price": 550,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 18,
+          "name": "КАТМИС",
+          "description": "КУРИНОЕ ФИЛЕ СО СВЕЖИМ ОГУРЦОМ И БОЛГАРСКИМ ПЕРЦЕМ, ЗАПРАВЛЕННОЕ ЗЕЛЕНЬЮ, ГРАНАТОМ И МАЙОНЕЗОМ (ИЛИ СМЕТАНОЙ) / 220ГР",
           "price": 490,
-          "weight": "180 г",
-          "allergens": ["Молоко", "Фундук"],
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 19,
+          "name": "ЦЕЗАРЬ-КРЕВЕТКА",
+          "description": "АВТОРСКИЙ САЛАТ С КРЕВЕТКОЙ / 250ГР",
+          "price": 650,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 20,
+          "name": "ЦЕЗАРЬ-ЛЮЛЯ",
+          "description": "АВТОРСКИЙ САЛАТ С ЛЮЛЯ-КЕБАБ ИЗ КУРИЦЫ / 250ГР",
+          "price": 520,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 21,
+          "name": "МЦАРЕ",
+          "description": "АВТОРСКИЙ САЛАТ СО СВИНИНОЙ И СВЕЖИМИ ОВОЩАМИ / 250ГР",
+          "price": 540,
+          "spiceLevel": 2,
+          "hasImage": true
+        },
+        {
+          "id": 22,
+          "name": "БАДРИДЖАНИ",
+          "description": "АВТОРСКИЙ САЛАТ С БАКЛАЖАНАМИ, СОЛЕНЫМ СЫРОМ И ПОМИДОРАМИ / 250ГР",
+          "price": 550,
+          "spiceLevel": 0,
+          "hasImage": true
+        }
+      ]
+    },
+    {
+      "id": "hot-starters",
+      "name": "Горячие закуски",
+      "items": [
+        {
+          "id": 11,
+          "name": "БАКЛАЖАНЫ С ПОМИДОРАМИ",
+          "description": "ОБЖАРЕННЫЕ БАКЛАЖАНЫ, НАЧИНЕННЫЕ СОУСОМ ИЗ ТУШЕНЫХ ПОМИДОРОВ, КИНЗЫ И АРОМАТНЫХ СПЕЦИЙ / 180ГР",
+          "price": 450,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 12,
+          "name": "ТОЛМА",
+          "description": "МЯСНОЙ ФАРШ, ЗАВЕРНУТЫЙ В МОЛОДЫЕ ВИНОГРАДНЫЕ ЛИСТЬЯ, ПОДАЕТСЯ С ЧЕСНОЧНЫМ СОУСОМ / 200ГР/50ГР",
+          "price": 480,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 13,
+          "name": "ШАМПИНЬОНЫ ПОД СЫРОМ",
+          "description": "ШАМПИНЬОНЫ СО СЛИВОЧНЫМ МАСЛОМ, ЗАПЕЧЕННЫЕ ПОД СЫРОМ / 200ГР",
+          "price": 470,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 14,
+          "name": "ШАМПИНЬОНЫ БЕЗ СЫРА",
+          "description": "ШАМПИНЬОНЫ, ЗАПЕЧЕННЫЕ БЕЗ СЫРА / 200ГР",
+          "price": 450,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "cold-starters",
+      "name": "Холодные закуски",
+      "items": [
+        {
+          "id": 1,
+          "name": "АССОРТИ СОЛЕНИЙ",
+          "description": "СОЛЕНЬЯ ПО-ГРУЗИНСКИ: ЗЕЛЕНЫЙ ПОМИДОР, СТРУЧКОВЫЙ ПЕРЕЦ, МАРИНОВАННЫЙ ОГУРЕЦ, КРАСНАЯ КАПУСТА, ЧЕСНОК / 300ГР",
+          "price": 850,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 2,
+          "name": "АССОРТИ МЯСНЫХ ДЕЛИКАТЕСОВ",
+          "description": "СУДЖУК, БАСТУРМА И ГОВЯЖИЙ ЯЗЫК / 240ГР",
+          "price": 1490,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 3,
+          "name": "АССОРТИ СЫРНОЕ",
+          "description": "КЛАССИЧЕСКИЕ СЫРЫ С МЕДОМ И ГРЕЦКИМ ОРЕХОМ / 250ГР / 50ГР",
+          "price": 1490,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 4,
+          "name": "ПАШТЕТ ИЗ КРАСНОГО ЛОБИО",
+          "description": "ОТВАРНАЯ КРАСНАЯ ФАСОЛЬ С КРАСНЫМ ЛУКОМ, КИНЗОЙ И ЗАПРАВКОЙ ИЗ ГРЕЦКОГО ОРЕХА / 180ГР",
+          "price": 450,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 5,
+          "name": "САЦИВИ С ШАМПИНЬОНАМИ",
+          "description": "ЖАРЕНЫЕ ШАМПИНЬОНЫ ПОД ОРЕХОВЫМ СОУСОМ С АРОМАТНЫМИ ГРУЗИНСКИМИ СПЕЦИЯМИ / 200ГР",
+          "price": 495,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 6,
+          "name": "САЦИВИ С КУРИЦЕЙ",
+          "description": "КУРИЦА ПОД ОРЕХОВЫМ СОУСОМ С АРОМАТНЫМИ ГРУЗИНСКИМИ СПЕЦИЯМИ / 200ГР",
+          "price": 480,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 7,
+          "name": "СЫР-ЗЕЛЕНЬ",
+          "description": "ДОМАШНИЙ СЫР И АРОМАТНАЯ ЗЕЛЕНЬ / 150ГР/100ГР",
+          "price": 590,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 8,
+          "name": "РУЛЕТИКИ ИЗ БАКЛАЖАНОВ (с сырной пастой)",
+          "description": "С СЫРНОЙ ПАСТОЙ / 200ГР",
+          "price": 480,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 9,
+          "name": "РУЛЕТИКИ ИЗ БАКЛАЖАНОВ (с ореховой пастой)",
+          "description": "С ОРЕХОВОЙ ПАСТОЙ / 200ГР",
+          "price": 530,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 10,
+          "name": "НАДУГИ",
+          "description": "РУЛЕТ ИЗ СЛИВОЧНО-ТВОРОЖНОГО ГРУЗ. СЫРА / 250ГР",
+          "price": 700,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "soups",
+      "name": "Супы",
+      "items": [
+        {
+          "id": 23,
+          "name": "БОЗБАШИ",
+          "description": "АРОМАТНЫЙ СУП С ОВОЩАМИ И НЕЖНОЙ БАРАНИНОЙ НА КОСТИ / 400ГР",
+          "price": 650,
+          "spiceLevel": 2,
+          "hasImage": true
+        },
+        {
+          "id": 24,
+          "name": "ЛОБИО (ГУСТОЙ СУП)",
+          "description": "ОТВАРНАЯ КРАСНАЯ ФАСОЛЬ С ЗЕЛЕНЬЮ, ЛУКОМ И ОСТРЫМ ПЕРЦЕМ, ПОДАЕТСЯ С МАРИНОВАННОЙ КАПУСТОЙ И ЛИМОНОМ / 400ГР",
+          "price": 450,
+          "spiceLevel": 2,
+          "hasImage": true
+        },
+        {
+          "id": 25,
+          "name": "ХАРЧО",
+          "description": "ОСТРЫЙ СУП ИЗ ГОВЯДИНЫ С РИСОМ, ЧЕСНОКОМ, КИНЗОЙ, ПЕТРУШКОЙ, ОСТРЫМ ПЕРЦЕМ И ЧАБРЕЦОМ / 400ГР",
+          "price": 560,
+          "spiceLevel": 3,
+          "hasImage": true
+        },
+        {
+          "id": 26,
+          "name": "ХАРЧО С ГРЕЦКИМ ОРЕХОМ",
+          "description": "ОСТРЫЙ СУП ИЗ ГОВЯДИНЫ С РИСОМ, ЧЕСНОКОМ, КИНЗОЙ, ПЕТРУШКОЙ, ОСТРЫМ ПЕРЦЕМ, ЧАБРЕЦОМ И ГРЕЦКИМ ОРЕХОМ / 400ГР",
+          "price": 580,
+          "spiceLevel": 3,
           "hasImage": false
         },
         {
-          "id": 102,
-          "name": "Крудо из дорадо с цитрусами",
-          "description": "Дорадо, грейпфрут, апельсин, редис и оливковое масло.",
-          "price": 780,
-          "weight": "145 г",
-          "allergens": ["Рыба"],
+          "id": 27,
+          "name": "ХАШИ",
+          "description": "НАСЫЩЕННЫЙ БУЛЬОН ИЗ РУБЦА И ГОВЯЖЬИХ НОЖЕК, ИМЕЕТ СПЕЦИФИЧЕСКИЙ ВКУС И АРОМАТ / 500ГР. СОЛЬ И ЧЕСНОЧНУЮ ЗАПРАВКУ ДОБАВЛЯЮТ САМОСТОЯТЕЛЬНО ГОСТИ",
+          "price": 580,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 28,
+          "name": "КУРИНЫЙ",
+          "description": "400ГР",
+          "price": 350,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "name": "Фирменные \"Кинкали\"",
+      "items": [
+        {
+          "id": 29,
+          "name": "КИНКАЛИ ПОД КРАСНЫМ ОРЕХОВЫМ СОУСОМ",
+          "description": "СВИНИНА/ГОВЯДИНА / 4 ШТ",
+          "price": 450,
+          "spiceLevel": 1,
+          "hasImage": true
+        },
+        {
+          "id": 30,
+          "name": "КИНКАЛИ ПОД ЖЕЛТЫМ ОРЕХОВЫМ СОУСОМ",
+          "description": "СВИНИНА/ГОВЯДИНА / 4 ШТ",
+          "price": 450,
+          "spiceLevel": 1,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "khinkali",
+      "name": "Хинкали",
+      "items": [
+        {
+          "id": 31,
+          "name": "ХИНКАЛИ С БАРАНИНОЙ",
+          "description": "1 ШТ",
+          "price": 135,
+          "spiceLevel": 1,
+          "hasImage": true
+        },
+        {
+          "id": 32,
+          "name": "ХИНКАЛИ С БАРАНИНОЙ И СЫРОМ",
+          "description": "1 ШТ",
+          "price": 155,
+          "spiceLevel": 0,
           "hasImage": false
         },
         {
-          "id": 103,
-          "name": "Брюссельская капуста",
-          "description": "Запечённая капуста с лимонной заправкой и хрустящей крошкой.",
-          "price": 460,
-          "weight": "190 г",
-          "allergens": ["Глютен"],
+          "id": 33,
+          "name": "ХИНКАЛИ С ГОВЯДИНОЙ И СВИНИНОЙ",
+          "description": "1 ШТ",
+          "price": 95,
+          "spiceLevel": 1,
+          "hasImage": true
+        },
+        {
+          "id": 34,
+          "name": "ХИНКАЛИ С МЯСОМ И СЫРОМ",
+          "description": "1 ШТ",
+          "price": 125,
+          "spiceLevel": 1,
+          "hasImage": true
+        },
+        {
+          "id": 35,
+          "name": "ХИНКАЛИ С ГРИБАМИ",
+          "description": "1 ШТ",
+          "price": 120,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 36,
+          "name": "ХИНКАЛИ С СЫРОМ",
+          "description": "1 ШТ",
+          "price": 120,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 37,
+          "name": "ХИНКАЛИ С СЫРОМ И МЯТОЙ",
+          "description": "1 ШТ",
+          "price": 125,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 38,
+          "name": "ХИНКАЛИ С КУРИЦЕЙ",
+          "description": "1 ШТ",
+          "price": 95,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 39,
+          "name": "ХИНКАЛИ С КУРИЦЕЙ И СЫРОМ",
+          "description": "1 ШТ",
+          "price": 115,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Выпечка",
+      "items": [
+        {
+          "id": 40,
+          "name": "КУБДАРИ",
+          "description": "ПИРОГ СО СВИНИНОЙ И ЛУКОМ, СОЧНЫЙ С ДУШИСТЫМИ СПЕЦИЯМИ / 500ГР",
+          "price": 670,
+          "spiceLevel": 1,
+          "hasImage": false
+        },
+        {
+          "id": 41,
+          "name": "ЛОБИАНИ",
+          "description": "ПИРОГ С НАЧИНКОЙ ИЗ КРАСНОЙ ФАСОЛИ И СПЕЦИЙ / 450ГР",
+          "price": 420,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 42,
+          "name": "ХАЧАПУРИ АДЖАРУЛИ",
+          "description": "ЛОДОЧКА, НАПОЛНЕННАЯ СЫРОМ, А СВЕРХУ РАЗБИВАЕТСЯ ЯЙЦО / 450ГР",
+          "price": 590,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 43,
+          "name": "ХАЧАПУРИ ИМЕРУЛИ",
+          "description": "ТРАДИЦИОННЫЙ ЗАКРЫТЫЙ ПИРОГ С НЕЖНОЙ ТВОРОЖНО-СЫРНОЙ НАЧИНКОЙ / 450ГР",
+          "price": 520,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 44,
+          "name": "ХАЧАПУРИ МЕГРУЛИ",
+          "description": "СЫР НАХОДИТСЯ ВНУТРИ И СВЕРХУ ЛЕПЕШКИ, ХРУСТЯЩАЯ КОРОЧКА И РАСПЛАВЛЕННЫЙ СЫР ПРИДАЮТ ОСОБЫЙ ВКУС / 450ГР",
+          "price": 570,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 45,
+          "name": "ШОТИС ПУРИ",
+          "description": "ГРУЗИНСКИЙ СВЕЖИЙ ХЛЕБ СОБСТВЕННОГО ПРИГОТОВЛЕНИЯ ИЗ РЖАНОЙ МУКИ",
+          "price": 80,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "grill",
+      "name": "Блюда на гриле",
+      "items": [
+        {
+          "id": 46,
+          "name": "АССОРТИ ИЗ ШАШЛЫКА",
+          "description": "СВИНИНА, КУРИЦА, ЛЮЛЯ-КЕБАБ ИЗ ГОВЯДИНЫ И СВИНИНЫ, ЛЮЛЯ-КЕБАБ ИЗ КУРИЦЫ / 1,2КГ/30ГР",
+          "price": 3100,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 47,
+          "name": "КАРЕ ИЗ БАРАНИНЫ",
+          "description": "200/30ГР",
+          "price": 950,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 48,
+          "name": "КОРЕЙКА СВИНАЯ",
+          "description": "200/30ГР",
+          "price": 570,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 49,
+          "name": "ЛЮЛЯ-КЕБАБ ИЗ БАРАНИНЫ",
+          "description": "150/30ГР",
+          "price": 510,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 50,
+          "name": "ЛЮЛЯ-КЕБАБ ИЗ ГОВЯДИНЫ И СВИНИНЫ",
+          "description": "150/30ГР",
+          "price": 450,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 51,
+          "name": "ЛЮЛЯ-КЕБАБ ИЗ КУРИЦЫ",
+          "description": "150/30ГР",
+          "price": 430,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 52,
+          "name": "ПЕРЕПЕЛКА",
+          "description": "1 ШТ",
+          "price": 490,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 53,
+          "name": "СТЕЙК ИЗ СЕМГИ",
+          "description": "200/100/30ГР",
+          "price": 1450,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 54,
+          "name": "ШАШЛЫК ИЗ БАРАНИНЫ",
+          "description": "100/30ГР",
+          "price": 580,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 55,
+          "name": "ШАШЛЫК ИЗ КУРИЦЫ",
+          "description": "100/30ГР",
+          "price": 430,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 56,
+          "name": "ШАШЛЫК ИЗ СВИНИНЫ",
+          "description": "100/30ГР",
+          "price": 470,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 57,
+          "name": "ШАШЛЫК ИЗ ГОВЯДИНЫ",
+          "description": "100/30ГР",
+          "price": 690,
+          "spiceLevel": 0,
           "hasImage": false
         }
       ]
     },
     {
       "id": "mains",
-      "name": "Горячее",
+      "name": "Горячие блюда",
       "items": [
         {
-          "id": 201,
-          "name": "Ризотто с лесными грибами",
-          "description": "Рис карнароли, белые грибы и выдержанный пармезан.",
-          "price": 790,
-          "weight": "270 г",
+          "id": 58,
+          "name": "ОДЖАХУРИ",
+          "description": "ОБЖАРЕННЫЕ КУСОЧКИ СВИНИНЫ И КАРТОФЕЛЯ С ЛУКОМ / 300ГР",
+          "price": 520,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 59,
+          "name": "ОСТРИ",
+          "description": "ТУШЕНАЯ ТЕЛЯТИНА В СОУСЕ СО СПЕЦИЯМИ / 250ГР",
+          "price": 650,
+          "spiceLevel": 3,
+          "hasImage": true
+        },
+        {
+          "id": 60,
+          "name": "ЧАКАПУЛИ",
+          "description": "КУСОЧКИ БАРАНИНЫ НА КОСТИ В СОУСЕ С ТАРХУНОМ, СЛИВОЙ ТКЕМАЛИ, БОЛЬШИМ КОЛИЧЕСТВОМ ЗЕЛЕНИ, С ДОБАВЛЕНИЕМ БЕЛОГО ВИНА / 300ГР",
+          "price": 690,
+          "spiceLevel": 1,
           "hasImage": false
         },
         {
-          "id": 202,
-          "name": "Цыплёнок с пюре из сельдерея",
-          "description": "Запечённое филе, пюре из корня сельдерея и соус из печёного чеснока.",
-          "price": 850,
-          "weight": "320 г",
+          "id": 61,
+          "name": "ЧАНАХИ",
+          "description": "НЕЖНАЯ БАРАНИНА НА КОСТИ В СОУСЕ С БАКЛАЖАНОМ, ПЕРЦЕМ И КАРТОФЕЛЕМ / 300ГР",
+          "price": 710,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 62,
+          "name": "ЧАХОХБИЛИ",
+          "description": "КУРИЦА НА КОСТИ, ТУШЕННАЯ СО СПЕЦИЯМИ И ТОМАТАМИ / 250ГР",
+          "price": 450,
+          "spiceLevel": 0,
+          "hasImage": true
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Гарниры",
+      "items": [
+        {
+          "id": 63,
+          "name": "КАРТОФЕЛЬ ФРИ",
+          "description": "150ГР",
+          "price": 300,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 64,
+          "name": "КАРТОФЕЛЬНЫЕ ПОЛОВИНКИ",
+          "description": "150ГР",
+          "price": 350,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 65,
+          "name": "АДЖАПСАНДАЛИ",
+          "description": "БОЛГАРСКИЙ ПЕРЕЦ, СОТЕ ИЗ БАКЛАЖАН, КАРТОФЕЛЯ И ПОМИДОРОВ / 200ГР",
+          "price": 350,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 66,
+          "name": "ОВОЩИ ГРИЛЬ",
+          "description": "БАКЛАЖАН, ПОМИДОР, БОЛГАРСКИЙ ПЕРЕЦ, КАРТОФЕЛЬ / 200ГР",
+          "price": 350,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 68,
+          "name": "МЦВАНЕ ЛОБИО",
+          "description": "ЗЕЛЕНАЯ СТРУЧКОВАЯ ФАСОЛЬ, ОБЖАРЕННАЯ С ЧЕСНОКОМ, КИНЗОЙ И СОЕВЫМ СОУСОМ / 150ГР",
+          "price": 350,
+          "spiceLevel": 0,
           "hasImage": false
         }
       ]
     },
     {
-      "id": "drinks",
-      "name": "Напитки",
-      "menuLayout": "list",
+      "id": "sauces",
+      "name": "Соусы",
       "items": [
         {
-          "id": 301,
-          "name": "Грушевый лимонад",
-          "description": "Груша, розмарин и лимон.",
-          "price": 340,
-          "weight": "330 мл",
+          "id": 69,
+          "name": "ГРАНАТОВЫЙ",
+          "description": "КИСЛО-СЛАДКИЙ ВКУС, ОТЛИЧНО ПОДХОДИТ К МЯСУ / 50ГР",
+          "price": 150,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 70,
+          "name": "САЦЕБЕЛИ",
+          "description": "ГОТОВИТСЯ ИЗ ТОМАТОВ С ДОБАВЛЕНИЕМ ТРАВ И СПЕЦИЙ / 50ГР",
+          "price": 80,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 71,
+          "name": "ОСТРЫЙ",
+          "description": "ТОМАТНЫЙ СОУС С КИНЗОЙ, ЛУКОМ И ОСТРЫМ ПЕРЦЕМ / 50ГР",
+          "price": 80,
+          "spiceLevel": 2,
+          "hasImage": true
+        },
+        {
+          "id": 72,
+          "name": "ТКЕМАЛИ",
+          "description": "СОУС ИЗ СЛИВЫ ТКЕМАЛИ, КИСЛО-СЛАДКИЙ ВКУС С ЛЕГКОЙ ДОЛЕЙ ОСТРОТЫ / 50ГР",
+          "price": 110,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 73,
+          "name": "ЧЕСНОЧНЫЙ",
+          "description": "СОУС ИЗ НЕЖНОЙ СМЕТАНЫ, АРОМАТНОГО ЧЕСНОКА И ЗЕЛЕНИ / 50ГР",
+          "price": 70,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 74,
+          "name": "СМЕТАНА",
+          "description": "50ГР",
+          "price": 80,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 75,
+          "name": "КЕТЧУП",
+          "description": "50ГР",
+          "price": 80,
+          "spiceLevel": 0,
+          "hasImage": true
+        },
+        {
+          "id": 76,
+          "name": "МАЙОНЕЗ",
+          "description": "50ГР",
+          "price": 80,
+          "spiceLevel": 0,
+          "hasImage": true
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Десерты",
+      "items": [
+        {
+          "id": 77,
+          "name": "ДЕСЕРТ СОБСТВЕННОГО ПРОИЗВОДСТВА",
+          "description": "В АССОРТИМЕНТЕ. УТОЧНЯЙТЕ ОБ АССОРТИМЕНТЕ У ОФИЦИАНТА / 150/50/10ГР",
+          "price": 420,
+          "spiceLevel": 0,
           "hasImage": false
         },
         {
-          "id": 302,
-          "name": "Флэт уайт",
-          "description": "Двойной эспрессо и молоко.",
-          "price": 290,
-          "weight": "200 мл",
+          "id": 78,
+          "name": "АССОРТИ ФРУКТОВОЕ",
+          "description": "СЕЗОННЫЕ ФРУКТЫ / 1000ГР",
+          "price": 1200,
+          "spiceLevel": 0,
           "hasImage": false
+        },
+        {
+          "id": 79,
+          "name": "ШАРИК МОРОЖЕНОГО",
+          "description": "УТОЧНЯЙТЕ ОБ АССОРТИМЕНТЕ У ОФИЦИАНТА / 150ГР",
+          "price": 250,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "hot-drinks",
+      "name": "Горячие напитки",
+      "items": [
+        {
+          "id": 80,
+          "name": "ЧАЙ",
+          "description": "ЧЕРНЫЙ / ЗЕЛЕНЫЙ / ТРАВЯНОЙ / ФРУКТОВЫЙ / ФРУКТОВЫЙ-ЯГОДНЫЙ / БЕРГАМОТ / ЧАБРЕЦ / 600МЛ",
+          "price": 390,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 81,
+          "name": "ПРЯНЫЙ ОБЛЕПИХОВЫЙ ФИРМЕННЫЙ",
+          "description": "600МЛ",
+          "price": 600,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 82,
+          "name": "ГЛИНТВЕЙН",
+          "description": "НА ЯБЛОЧНОМ / ВИШНЕВОМ СОКЕ, С ДОБАВЛЕНИЕМ ПРЯНОСТЕЙ / 250МЛ",
+          "price": 300,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 83,
+          "name": "ЧАЙ ФИРМЕННЫЙ ТАЕЖНЫЙ",
+          "description": "600МЛ",
+          "price": 600,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 84,
+          "name": "ЧАЙ ФИРМЕННЫЙ КЕДРОВЫЙ",
+          "description": "600МЛ",
+          "price": 600,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 85,
+          "name": "ЧАЙ ФИРМЕННЫЙ КОРОЛЕВСКИЙ ШИПОВНИК",
+          "description": "600МЛ",
+          "price": 600,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 86,
+          "name": "ЭСПРЕССО",
+          "description": "50МЛ",
+          "price": 180,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 87,
+          "name": "АМЕРИКАНО",
+          "description": "120МЛ",
+          "price": 180,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 88,
+          "name": "КАПУЧИНО / ФРЕДО КАПУЧИНО",
+          "description": "200МЛ",
+          "price": 260,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 89,
+          "name": "ЛАТТЕ",
+          "description": "200МЛ",
+          "price": 290,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 91,
+          "name": "КОФЕ ВАРЕНЫЙ В ТУРКЕ",
+          "description": "50МЛ",
+          "price": 180,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 92,
+          "name": "КОФЕ ВАРЕНЫЙ В ТУРКЕ",
+          "description": "120МЛ",
+          "price": 200,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 93,
+          "name": "КАКАО",
+          "description": "200МЛ",
+          "price": 200,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 94,
+          "name": "ФЛЕТ УАЙТ",
+          "description": "250МЛ",
+          "price": 390,
+          "spiceLevel": 0,
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "name": "Безалкогольные напитки",
+      "items": [
+        {
+          "id": 99,
+          "name": "КОЛА",
+          "description": "300МЛ",
+          "price": 250,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 101,
+          "name": "ГРУЗИНСКИЙ ЛИМОНАД",
+          "description": "500МЛ",
+          "price": 400,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 103,
+          "name": "МОРС",
+          "description": "КЛЮКВА / ОБЛЕПИХА / 200МЛ",
+          "price": 150,
+          "spiceLevel": 0,
+          "hasImage": false
+        },
+        {
+          "id": 104,
+          "name": "МОРС",
+          "description": "КЛЮКВА / ОБЛЕПИХА / 1000МЛ",
+          "price": 750,
+          "spiceLevel": 0,
+          "hasImage": true
         }
       ]
     }

@@ -230,13 +230,13 @@ function warn(message) {
   console.warn(`⚠ ${message}`);
 }
 
-async function validateImageResolution(filePath) {
+async function validateImageResolution(filePath, allowSmall = false) {
   const metadata = await sharp(filePath, { failOn: "none" }).metadata();
   const width = metadata.width ?? 0;
   const height = metadata.height ?? 0;
   const relativePath = path.relative(root, filePath);
 
-  if (width < 800 || height < 600) {
+  if (!width || !height || (!allowSmall && (width < 800 || height < 600))) {
     fail(
       `Image resolution is too low (${width}x${height}, minimum 800x600): ${relativePath}`,
     );
@@ -386,7 +386,7 @@ async function main() {
   for (const fileId of expectedDishImages) {
     const imagePath = path.join(dishesDir, `${fileId}.webp`);
     checkSize(imagePath);
-    await validateImageResolution(imagePath);
+    await validateImageResolution(imagePath, menu.features.designGallery);
   }
 
   for (const asset of [

@@ -1,6 +1,7 @@
 @import "./reset.css";
 @import "./variables.css";
 @import "./accessibility.css";
+@import "./design-fonts.css";
 
 html {
   scroll-behavior: smooth;

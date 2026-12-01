@@ -33,7 +33,7 @@ export function MenuDownloads({ downloads }: MenuDownloadsProps) {
                 rel="noopener noreferrer"
                 download
               >
-                PDF
+                {item.file.toLowerCase().endsWith(".docx") ? "DOCX" : "PDF"}
               </a>
             </div>
           ))}
