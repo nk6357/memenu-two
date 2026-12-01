@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "restaurant": {
+    "name": "Бистро «Сезон»",
+    "shortDescription": "Демонстрационное QR-меню",
+    "description": "Сезонные закуски, горячее и напитки. Пример того, как меню заведения выглядит в MeMenu.",
+    "currency": "RUB",
+    "locale": "ru-RU",
+    "timeZone": "Europe/Moscow",
+    "socialLinks": []
+  },
+  "theme": {
+    "preset": "editorial"
+  },
+  "features": {
+    "designGallery": true,
+    "search": true,
+    "categoryNavigation": true,
+    "dishModal": true,
+    "contacts": false,
+    "downloadableMenu": false,
+    "showDescriptions": true,
+    "showWeights": true,
+    "showLabels": true,
+    "showAllergens": true,
+    "showSpiceLevel": true,
+    "showUnavailableItems": false
+  },
+  "legal": {
+    "enabled": false,
+    "cookieNotice": {
+      "enabled": true,
+      "text": "Сайт использует только необходимые технические файлы cookie и локальное хранилище для корректной работы. Аналитические и рекламные cookie не используются.",
+      "buttonLabel": "Понятно"
+    }
+  },
+  "seo": {
+    "index": false,
+    "title": "MeMenu — галерея дизайнов QR-меню",
+    "description": null
+  },
+  "downloads": [],
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Закуски",
+      "menuLayout": "grid",
+      "items": [
+        {
+          "id": 101,
+          "name": "Печёная морковь с орехами",
+          "description": "Йогуртовый крем, жареный фундук и свежая зелень.",
+          "price": 490,
+          "weight": "180 г",
+          "allergens": ["Молоко", "Фундук"],
+          "hasImage": false
+        },
+        {
+          "id": 102,
+          "name": "Крудо из дорадо с цитрусами",
+          "description": "Дорадо, грейпфрут, апельсин, редис и оливковое масло.",
+          "price": 780,
+          "weight": "145 г",
+          "allergens": ["Рыба"],
+          "hasImage": false
+        },
+        {
+          "id": 103,
+          "name": "Брюссельская капуста",
+          "description": "Запечённая капуста с лимонной заправкой и хрустящей крошкой.",
+          "price": 460,
+          "weight": "190 г",
+          "allergens": ["Глютен"],
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": "Горячее",
+      "items": [
+        {
+          "id": 201,
+          "name": "Ризотто с лесными грибами",
+          "description": "Рис карнароли, белые грибы и выдержанный пармезан.",
+          "price": 790,
+          "weight": "270 г",
+          "hasImage": false
+        },
+        {
+          "id": 202,
+          "name": "Цыплёнок с пюре из сельдерея",
+          "description": "Запечённое филе, пюре из корня сельдерея и соус из печёного чеснока.",
+          "price": 850,
+          "weight": "320 г",
+          "hasImage": false
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Напитки",
+      "menuLayout": "list",
+      "items": [
+        {
+          "id": 301,
+          "name": "Грушевый лимонад",
+          "description": "Груша, розмарин и лимон.",
+          "price": 340,
+          "weight": "330 мл",
+          "hasImage": false
+        },
+        {
+          "id": 302,
+          "name": "Флэт уайт",
+          "description": "Двойной эспрессо и молоко.",
+          "price": 290,
+          "weight": "200 мл",
+          "hasImage": false
+        }
+      ]
+    }
+  ]
+}
